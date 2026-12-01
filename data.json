@@ -1,0 +1,274 @@
+{
+ "updated_at": "2026-11-30T23:09:30Z",
+ "latest_order_at": "2026-11-30T23:08:44Z",
+ "orders_read": 1594,
+ "revenue": 458272.97,
+ "orders": 1591,
+ "units": 1901,
+ "customers": 1557,
+ "aff_orders": 513,
+ "new_customers": 256,
+ "new_cust_pct": 16.4,
+ "aff_revenue": 147281.73,
+ "aff_customers": 496,
+ "aff_aov": 287.1,
+ "aff_rev_pct": 32.1,
+ "aff_order_pct": 32.2,
+ "house_orders": 1078,
+ "house_revenue": 310991.24,
+ "house_customers": 1063,
+ "house_aov": 288.49,
+ "daily": [
+  {
+   "day": "2026-11-20",
+   "orders": 1,
+   "revenue": 249.97,
+   "aff_orders": 1,
+   "aff_revenue": 249.97
+  },
+  {
+   "day": "2026-11-21",
+   "orders": 4,
+   "revenue": 1249.85,
+   "aff_orders": 0,
+   "aff_revenue": 0.0
+  },
+  {
+   "day": "2026-11-22",
+   "orders": 269,
+   "revenue": 79490.46,
+   "aff_orders": 87,
+   "aff_revenue": 25746.91
+  },
+  {
+   "day": "2026-11-23",
+   "orders": 195,
+   "revenue": 59992.8,
+   "aff_orders": 82,
+   "aff_revenue": 24997.0
+  },
+  {
+   "day": "2026-11-24",
+   "orders": 164,
+   "revenue": 48244.21,
+   "aff_orders": 60,
+   "aff_revenue": 18247.81
+  },
+  {
+   "day": "2026-11-25",
+   "orders": 129,
+   "revenue": 39995.2,
+   "aff_orders": 48,
+   "aff_revenue": 14498.26
+  },
+  {
+   "day": "2026-11-26",
+   "orders": 105,
+   "revenue": 30996.28,
+   "aff_orders": 28,
+   "aff_revenue": 8249.01
+  },
+  {
+   "day": "2026-11-27",
+   "orders": 208,
+   "revenue": 60242.77,
+   "aff_orders": 50,
+   "aff_revenue": 14998.2
+  },
+  {
+   "day": "2026-11-28",
+   "orders": 96,
+   "revenue": 26946.55,
+   "aff_orders": 31,
+   "aff_revenue": 8178.95
+  },
+  {
+   "day": "2026-11-29",
+   "orders": 164,
+   "revenue": 42234.24,
+   "aff_orders": 50,
+   "aff_revenue": 12758.26
+  },
+  {
+   "day": "2026-11-30",
+   "orders": 256,
+   "revenue": 68630.64,
+   "aff_orders": 76,
+   "aff_revenue": 19357.36
+  }
+ ],
+ "affiliates_total": 92,
+ "affiliates": [
+  {
+   "affiliate": "Agora Publishing",
+   "orders": 97,
+   "revenue": 27746.58,
+   "rev_pct": 6.1
+  },
+  {
+   "affiliate": "Robert Scott Bell",
+   "orders": 40,
+   "revenue": 12078.5,
+   "rev_pct": 2.6
+  },
+  {
+   "affiliate": "Scott Palmer",
+   "orders": 42,
+   "revenue": 11608.56,
+   "rev_pct": 2.5
+  },
+  {
+   "affiliate": "Judy Mikovits",
+   "orders": 33,
+   "revenue": 9818.8,
+   "rev_pct": 2.1
+  },
+  {
+   "affiliate": "Scot Proctor",
+   "orders": 20,
+   "revenue": 7129.13,
+   "rev_pct": 1.6
+  },
+  {
+   "affiliate": "Lance Merrill",
+   "orders": 23,
+   "revenue": 6229.22,
+   "rev_pct": 1.4
+  },
+  {
+   "affiliate": "Ty Bollinger",
+   "orders": 15,
+   "revenue": 3979.49,
+   "rev_pct": 0.9
+  },
+  {
+   "affiliate": "Christiane Northrup",
+   "orders": 13,
+   "revenue": 3629.55,
+   "rev_pct": 0.8
+  },
+  {
+   "affiliate": "Stephen Gardner",
+   "orders": 13,
+   "revenue": 3219.61,
+   "rev_pct": 0.7
+  },
+  {
+   "affiliate": "Greg Matsen",
+   "orders": 11,
+   "revenue": 3099.61,
+   "rev_pct": 0.7
+  },
+  {
+   "affiliate": "Anne Archer",
+   "orders": 11,
+   "revenue": 3099.61,
+   "rev_pct": 0.7
+  },
+  {
+   "affiliate": "Carrie Madej",
+   "orders": 8,
+   "revenue": 2879.64,
+   "rev_pct": 0.6
+  }
+ ],
+ "subscribers": {
+  "sub_orders": 564,
+  "sub_customers": 551,
+  "sub_revenue": 154890.77,
+  "sub_aov": 274.63,
+  "sub_order_pct": 35.4,
+  "sub_rev_pct": 33.8,
+  "sub_aff_orders": 202,
+  "other_orders": 1027,
+  "other_customers": 1006,
+  "other_revenue": 303382.2,
+  "other_aov": 295.41,
+  "other_order_pct": 64.6,
+  "other_rev_pct": 66.2,
+  "other_aff_orders": 311
+ },
+ "two_units": [
+  {
+   "group": "All orders",
+   "section": "total",
+   "two_orders": 310,
+   "group_orders": 1591,
+   "two_pct": 19.5,
+   "two_revenue": 149281.4,
+   "two_units": 620
+  },
+  {
+   "group": "Active subscribers",
+   "section": "subscriber",
+   "two_orders": 77,
+   "group_orders": 564,
+   "two_pct": 13.7,
+   "two_revenue": 37055.38,
+   "two_units": 154
+  },
+  {
+   "group": "Everyone else",
+   "section": "subscriber",
+   "two_orders": 233,
+   "group_orders": 1027,
+   "two_pct": 22.7,
+   "two_revenue": 112226.02,
+   "two_units": 466
+  },
+  {
+   "group": "Affiliate",
+   "section": "channel",
+   "two_orders": 96,
+   "group_orders": 513,
+   "two_pct": 18.7,
+   "two_revenue": 46734.24,
+   "two_units": 192
+  },
+  {
+   "group": "CM house",
+   "section": "channel",
+   "two_orders": 214,
+   "group_orders": 1078,
+   "two_pct": 19.9,
+   "two_revenue": 102547.16,
+   "two_units": 428
+  },
+  {
+   "group": "Subscriber via affiliate",
+   "section": "both",
+   "two_orders": 29,
+   "group_orders": 202,
+   "two_pct": 14.4,
+   "two_revenue": 14078.26,
+   "two_units": 58
+  },
+  {
+   "group": "Subscriber via house",
+   "section": "both",
+   "two_orders": 48,
+   "group_orders": 362,
+   "two_pct": 13.3,
+   "two_revenue": 22977.12,
+   "two_units": 96
+  },
+  {
+   "group": "Non-subscriber via affiliate",
+   "section": "both",
+   "two_orders": 67,
+   "group_orders": 311,
+   "two_pct": 21.5,
+   "two_revenue": 32655.98,
+   "two_units": 134
+  },
+  {
+   "group": "Non-subscriber via house",
+   "section": "both",
+   "two_orders": 166,
+   "group_orders": 716,
+   "two_pct": 23.2,
+   "two_revenue": 79570.04,
+   "two_units": 332
+  }
+ ]
+}
